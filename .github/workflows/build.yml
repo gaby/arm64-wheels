@@ -41,7 +41,7 @@ jobs:
           - v0.2.63       
     steps:
       - name: Checkout abetlen/llama-cpp-python
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: 'abetlen/llama-cpp-python'
           ref: '${{ matrix.version }}'
@@ -95,7 +95,7 @@ jobs:
           package_directory: public/llama-cpp-python/
 
       - name: Checkout main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: main
 
